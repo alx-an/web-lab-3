@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2048</title><link rel="stylesheet" href="style.css"><script defer src="engine.js"></script><script defer src="game.js"></script></head>
+<body><main><header><h1>2048</h1><div class="score">Счёт <strong id="score">0</strong></div></header>
+<div class="bar"><button id="restart">Новая игра</button><button id="undo">Отменить ход</button><button id="records">Рекорды</button></div>
+<div id="board" role="img" aria-label="Игровое поле"></div>
+<p class="hint">Смахните по полю в сторону хода.</p></main>
+<dialog id="finish"><h2 id="message">Игра окончена</h2><p id="total"></p><form id="record"><label for="name">Имя игрока</label><input id="name" maxlength="32" required autocomplete="off"><button>Сохранить результат</button></form><button id="again">Начать заново</button><button id="showTop">Рекорды</button></dialog>
+<dialog id="leaders"><h2>Таблица рекордов</h2><table><thead><tr><th>Имя</th><th>Очки</th><th>Дата</th></tr></thead><tbody></tbody></table><p id="empty">Пока нет сохранённых игр.</p><button id="close">Закрыть</button></dialog></body></html>
